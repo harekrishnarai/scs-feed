@@ -1,6 +1,6 @@
 # Supply Chain Security Daily Report
 **Date:** 2026-11-28
-**Total Reports Found:** 8
+**Total Reports Found:** 11
 
 ## Summary
 
@@ -8,13 +8,65 @@ This automated report aggregates supply chain security-related news, vulnerabili
 
 ## Hacker News
 
-### 1. Show HN: Plain-Auth an open-source authentication library for Go
+### 1. Government tech systems are failing – and Trump fired the tech experts
 
-**Link:** [https://github.com/Plain-Org/plain-auth](https://github.com/Plain-Org/plain-auth)
+**Link:** [https://thehill.com/opinion/cybersecurity/6232948-gov-outages-staffing-crisis/](https://thehill.com/opinion/cybersecurity/6232948-gov-outages-staffing-crisis/)
 
 **Published:** 11/28/2026
 
-**Summary:** Hey everyone, I've always loved the simplicity of Go, but the only thing keeping me from switching all of my backends to Go is really one package, and one package only, which is Better-Auth. It's just so easy to use: simple plugin, and start working. It's got everything I need: organizations, teams, billing, social auth, everything. I tried to scour GitHub and the open source community for anything remotely close to it in Go, and I honestly couldn't find anything that was worth it, so I just decided to make it myself. It's an open-source Go package. It is not 100% feature parity with Better-Auth yet, but it's getting there. Would love some feedback. For anyone to try it out, it works with pretty much all of those routers: Chi, Echo, Fiber, Mux and more. Any feedback is greatly appreciated. Oh, and it's also my very first open source repo, so I'm learning as I go. Comments URL: https://news.ycombinator.com/item?id=50673212 Points: 2 # Comments: 0
+**Summary:** Article URL: https://thehill.com/opinion/cybersecurity/6232948-gov-outages-staffing-crisis/ Comments URL: https://news.ycombinator.com/item?id=50683341 Points: 2 # Comments: 0
+
+---
+
+### 2. Philadelphia Experiment
+
+**Link:** [https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html)
+
+**Published:** 11/28/2026
+
+**Summary:** Article URL: https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html Comments URL: https://news.ycombinator.com/item?id=50683281 Points: 1 # Comments: 0
+
+---
+
+### 3. Salesforce: Turning a Freescale Dev Board into a Macintosh
+
+**Link:** [https://bbenchoff.com/pages/Salesforce.html](https://bbenchoff.com/pages/Salesforce.html)
+
+**Published:** 11/28/2026
+
+**Summary:** Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50683258 Points: 1 # Comments: 0
+
+---
+
+## Bleeping Computer Security
+
+### 1. College Board confirms data breach after unauthorized password changes
+
+**Link:** [https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+
+**Published:** 11/28/2026
+
+**Summary:** College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+
+---
+
+### 2. pCloud confirms password manager hack after suspicious login alerts
+
+**Link:** [https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
+
+**Published:** 11/27/2026
+
+**Summary:** The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
+
+---
+
+### 3. US Air Force cloud platform reportedly hacked in latest federal breach
+
+**Link:** [https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
+
+**Published:** 11/27/2026
+
+**Summary:** Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
 
 ---
 
@@ -37,28 +89,6 @@ This automated report aggregates supply chain security-related news, vulnerabili
 **Published:** 11/27/2026
 
 **Summary:** This essay originally appeared in The Guardian. It’s an expanded version of the one I posted as “We Get the Infrastructure We Pay For.” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft, the FAA, a handful of banks, United Airlines, an unnamed classified NSA network, and Apple. People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any cyberattack, coordinated or not. And, even more surprising, they don’t seem to be the result of AI. (We can’t say anything about the NSA; we’ll probably never know the details of that one.) It’s really just a series of unfortunate coincidences...
-
----
-
-## Bleeping Computer Security
-
-### 1. pCloud confirms password manager hack after suspicious login alerts
-
-**Link:** [https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
-
-**Published:** 11/27/2026
-
-**Summary:** The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
-
----
-
-### 2. US Air Force cloud platform reportedly hacked in latest federal breach
-
-**Link:** [https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
-
-**Published:** 11/27/2026
-
-**Summary:** Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
 
 ---
 
@@ -121,4 +151,4 @@ This report is automatically generated daily by monitoring various cybersecurity
 
 **Keywords Monitored:** supply chain, dependency, package, malicious package, software supply, npm, pypi, backdoor, vulnerability
 
-**Last Updated:** 2026-11-28T01:31:58.249Z
+**Last Updated:** 2026-11-28T23:49:15.797Z

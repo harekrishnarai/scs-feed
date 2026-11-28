@@ -1,10 +1,10 @@
 {
   "date": "2026-11-28",
-  "totalReports": 8,
+  "totalReports": 11,
   "sources": [
     "Hacker News",
-    "Schneier on Security",
     "Bleeping Computer Security",
+    "Schneier on Security",
     "StepSecurity Blog",
     "The Hacker News"
   ],
