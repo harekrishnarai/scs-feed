@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "totalReports": 19,
+  "sources": [
+    "Hacker News",
+    "Schneier on Security",
+    "Sonatype Security Research",
+    "The Hacker News",
+    "Bleeping Computer Security",
+    "Endor Labs Blog",
+    "JFrog Security Blog",
+    "GitGuardian Blog",
+    "StepSecurity Blog"
+  ],
+  "reportPath": "/home/runner/work/scs-feed/scs-feed/2026-12-02/supply-chain-report.md"
+}
