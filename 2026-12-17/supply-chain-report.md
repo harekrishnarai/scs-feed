@@ -1,36 +1,24 @@
 # Supply Chain Security Daily Report
 **Date:** 2026-12-17
-**Total Reports Found:** 13
+**Total Reports Found:** 17
 
 ## Summary
 
 This automated report aggregates supply chain security-related news, vulnerabilities, and research from multiple trusted sources.
 
-## Hacker News
-
-### 1. Open-source shared clipboard for text and files across browsers
-
-**Link:** [https://paste.swissmakers.ch/](https://paste.swissmakers.ch/)
-
-**Published:** 12/17/2026
-
-**Summary:** Article URL: https://paste.swissmakers.ch/ Comments URL: https://news.ycombinator.com/item?id=50928316 Points: 1 # Comments: 0
-
----
-
-### 2. Show HN: I made Computer use feature that doesn't hijack your control.
-
-**Link:** [https://news.ycombinator.com/item?id=50928207](https://news.ycombinator.com/item?id=50928207)
-
-**Published:** 12/17/2026
-
-**Summary:** Hi HN! AutoCUA(automatic computer use agent) is the first open-source library that doesn't take control of your screen and no its not VM or cloud, The agent works on a dedicated screen created programmatically and works there and everything syncs in real time with user screen. Built to bring human closer to Computer use rather replace it. you can jump inside agent screen if you want or ask the application to make certain edit then send it back to agent screen. OS: mac, windows, linux. Github: https://github.com/ComputerUseAgent/AutoCua Comments URL: https://news.ycombinator.com/item?id=50928207 Points: 1 # Comments: 0
-
----
-
 ## Bleeping Computer Security
 
-### 1. Luxury watchmaker OMEGA discloses data breach impacting customers
+### 1. Booking.com warns of third-party breach exposing ID verification data
+
+**Link:** [https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
+
+**Published:** 12/17/2026
+
+**Summary:** Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]
+
+---
+
+### 2. Luxury watchmaker OMEGA discloses data breach impacting customers
 
 **Link:** [https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
 
@@ -40,9 +28,71 @@ This automated report aggregates supply chain security-related news, vulnerabili
 
 ---
 
+## JFrog Security Blog
+
+### 1. Control at Speed and Scale Is the New Security Imperative
+
+**Link:** [https://jfrog.com/blog/the-new-security-imperative/](https://jfrog.com/blog/the-new-security-imperative/)
+
+**Published:** 12/17/2026
+
+**Summary:** In an era when AI models can scan and fix vulnerabilities even in binaries (it’s firmware today but more will come tomorrow), what happens to supply chain security and governance? It needs to evolve to adapt as well. Our customers have been clear on what they need: immediate and continuous trust and security in their …
+
+---
+
+### 2. From Build Promotion to Application Governance with JFrog AppTrust
+
+**Link:** [https://jfrog.com/blog/from-build-promotion-to-application-governance-with-jfrog-apptrust/](https://jfrog.com/blog/from-build-promotion-to-application-governance-with-jfrog-apptrust/)
+
+**Published:** 12/16/2026
+
+**Summary:** For more than a decade, JFrog has given release teams the same advice: promote release candidates, never rebuild them. That advice still holds. What has changed is how software is built, how fast it ships, and how much is at stake when a release goes wrong. Two capabilities in JFrog Artifactory made that advice practical. …
+
+---
+
 ## The Hacker News
 
-### 1. Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+### 1. AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+
+**Link:** [https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
+
+**Published:** 12/17/2026
+
+**Summary:** Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.  At the heart of the attack lie AI agent skills,
+
+---
+
+### 2. Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers
+
+**Link:** [https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
+
+**Published:** 12/17/2026
+
+**Summary:** Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).  "It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar said. "The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.
+
+---
+
+### 3. Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
+
+**Link:** [https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html](https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html)
+
+**Published:** 12/17/2026
+
+**Summary:** Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.  The appliances filter an organization's email. The company has released a patch and said it has "identified exploitation activity affecting a limited number of ESG appliances."  The flaw, tracked
+
+---
+
+### 4. Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
+
+**Link:** [https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
+
+**Published:** 12/17/2026
+
+**Summary:** A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.  The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.  Patches for the vulnerability
+
+---
+
+### 5. Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
 
 **Link:** [https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html)
 
@@ -52,49 +102,43 @@ This automated report aggregates supply chain security-related news, vulnerabili
 
 ---
 
-### 2. Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens
+## Kiuwan Blog
 
-**Link:** [https://thehackernews.com/2026/12/hackers-breach-julia-programming.html](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
+### 1. What Are Secure Coding Standards? OWASP, CERT, and NIST SSDF Explained
 
-**Published:** 12/16/2026
+**Link:** [https://www.kiuwan.com/blog/secure-coding-guidelines/](https://www.kiuwan.com/blog/secure-coding-guidelines/)
 
-**Summary:** Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.  The access issue has been mitigated, and the maintainers do not believe users need to take any action.  The project's own checks have turned up no tampered artifacts
+**Published:** 12/17/2026
 
----
-
-### 3. New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
-
-**Link:** [https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
-
-**Published:** 12/16/2026
-
-**Summary:** Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.  The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.  "The stager fingerprints the host and waits as the server holds it in 'pending,' and
+**Summary:** Secure coding standards help development teams reduce security risk before software reaches production. They turn security principles into practical expectations for how teams design, write, review, test, and maintain code. The right approach is not to adopt every framework as a single checklist. Instead, organizations should use the standards and guidance that fit their applications, […]
 
 ---
 
-### 4. Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key
+## Sonatype Security Research
 
-**Link:** [https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html)
+### 1. Why Your Artifact Repository Knows More Than Your Security Tools
 
-**Published:** 12/16/2026
+**Link:** [https://www.sonatype.com/blog/why-your-artifact-repository-knows-more-than-your-security-tools](https://www.sonatype.com/blog/why-your-artifact-repository-knows-more-than-your-security-tools)
 
-**Summary:** An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.  Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.  The attacker did obtain secrets. In a statement
+**Published:** 12/17/2026
 
----
-
-### 5. GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
-
-**Link:** [https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
-
-**Published:** 12/16/2026
-
-**Summary:** GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.  The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.  "This release addresses the security issue CVE-2026-151084, a vulnerability
+**Summary:** When a security tool flags a vulnerable package, can another build still retrieve the affected version through an artifact repository? A vulnerability finding alone may not answer that.
 
 ---
 
 ## Endor Labs Blog
 
-### 1. Endor Labs now supports Echo Container Images and Echo Libraries | Endor Labs
+### 1. We found two security vulnerabilities in PewDiePie’s Odysseus AI workspace | Endor Labs
+
+**Link:** [https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
+
+**Published:** 12/16/2026
+
+**Summary:** A poisoned RSS headline could make PewDiePie's Odysseus AI run shell commands while you sleep. How Endor Labs AI SAST found two flaws, and how to fix them.
+
+---
+
+### 2. Endor Labs now supports Echo Container Images and Echo Libraries | Endor Labs
 
 **Link:** [https://www.endorlabs.com/learn/endor-labs-now-supports-echo-container-images-and-echo-libraries](https://www.endorlabs.com/learn/endor-labs-now-supports-echo-container-images-and-echo-libraries)
 
@@ -175,4 +219,4 @@ This report is automatically generated daily by monitoring various cybersecurity
 
 **Keywords Monitored:** supply chain, dependency, package, malicious package, software supply, npm, pypi, backdoor, vulnerability
 
-**Last Updated:** 2026-12-17T00:25:11.967Z
+**Last Updated:** 2026-12-17T22:20:07.798Z

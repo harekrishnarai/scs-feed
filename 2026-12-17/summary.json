@@ -1,10 +1,12 @@
 {
   "date": "2026-12-17",
-  "totalReports": 13,
+  "totalReports": 17,
   "sources": [
-    "Hacker News",
     "Bleeping Computer Security",
+    "JFrog Security Blog",
     "The Hacker News",
+    "Kiuwan Blog",
+    "Sonatype Security Research",
     "Endor Labs Blog",
     "GitGuardian Blog",
     "StepSecurity Blog",
