@@ -1,13 +1,15 @@
 {
   "date": "2026-12-22",
-  "totalReports": 12,
+  "totalReports": 15,
   "sources": [
-    "Hacker News",
-    "Krebs on Security",
     "Sonatype Security Research",
-    "The Hacker News",
-    "GitHub Security Blog",
     "GitGuardian Blog",
+    "The Hacker News",
+    "Kiuwan Blog",
+    "Endor Labs Blog",
+    "StepSecurity Blog",
+    "Krebs on Security",
+    "GitHub Security Blog",
     "Bleeping Computer Security"
   ],
   "reportPath": "/home/runner/work/scs-feed/scs-feed/2026-12-22/supply-chain-report.md"
