@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-29",
+  "totalReports": 8,
+  "sources": [
+    "The Hacker News",
+    "GitGuardian Blog",
+    "StepSecurity Blog"
+  ],
+  "reportPath": "/home/runner/work/scs-feed/scs-feed/2026-12-29/supply-chain-report.md"
+}
