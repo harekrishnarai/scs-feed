@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-01",
+  "totalReports": 8,
+  "sources": [
+    "Schneier on Security",
+    "The Hacker News",
+    "StepSecurity Blog",
+    "Sonatype Security Research"
+  ],
+  "reportPath": "/home/runner/work/scs-feed/scs-feed/2027-01-01/supply-chain-report.md"
+}
